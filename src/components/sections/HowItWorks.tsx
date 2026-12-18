@@ -13,7 +13,7 @@ export default function HowItWorks() {
             tag: "Protokol",
             title: "Postupak tretmana",
             steps: [
-                { number: "01", name: "Cleanser", subtitle: "Čišćenje", desc: "Losion uklanja nečistoće sa lica i skida šminku. Pre upotrebe promućkati." },
+                { number: "01", name: "Cleanser", subtitle: "Čišćenje", desc: "Losion uklanja nečistoće sa lica i skida šminku." },
                 { number: "02", name: "Liberty", subtitle: "Enzimski piling", desc: "Dubinski dezinfikuje pore, otvara ih i pravi sterilnu sredinu za aplikaciju filera." },
                 { number: "03", name: "Oasis Serum", subtitle: "Zaštita", desc: "Anti-age serum štiti kožu od pritiska vazduha tokom aplikacije i hrani je." },
                 { number: "04", name: "Fileri", subtitle: "Aplikacija ~20min", desc: "Čarobni štapić u vašim rukama. Kombinujte šest filera prema nameni — prvi naneseni ima najveći efekat." },
@@ -25,7 +25,7 @@ export default function HowItWorks() {
             tag: "Protocol",
             title: "Treatment Procedure",
             steps: [
-                { number: "01", name: "Cleanser", subtitle: "Cleansing", desc: "The lotion removes impurities and makeup. Shake before use." },
+                { number: "01", name: "Cleanser", subtitle: "Cleansing", desc: "The lotion removes impurities and makeup." },
                 { number: "02", name: "Liberty", subtitle: "Enzyme peel", desc: "Deep-disinfects pores, opens them and creates a sterile environment for filler application." },
                 { number: "03", name: "Oasis Serum", subtitle: "Protection", desc: "Anti-age serum protects the skin from air pressure during application and nourishes it." },
                 { number: "04", name: "Fillers", subtitle: "Application ~20min", desc: "A magic wand in your hands. Combine the six fillers by purpose — the first applied has the greatest effect." },

@@ -18,7 +18,7 @@ export default function Hero() {
 
     const T = {
         sr: {
-            eyebrow: "Prirodna kozmetika · Eliksir od kristala",
+            eyebrow: "Prirodna kozmetika",
             line1: "Magic",
             line2: "Crystals",
             sub: "Nega kože kreirana za one kojima je kvalitet važniji od kompromisa.",
@@ -29,7 +29,7 @@ export default function Hero() {
             stat3n: "EU", stat3l: "Sertifikovano",
         },
         en: {
-            eyebrow: "Natural cosmetics · Crystal elixir",
+            eyebrow: "Natural cosmetics",
             line1: "Magic",
             line2: "Crystals",
             sub: "Skincare crafted for those who choose quality over compromise.",

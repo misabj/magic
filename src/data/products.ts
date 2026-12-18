@@ -1164,8 +1164,8 @@ Luksuzna formulacija koja kombinuje hidrataciju, barijernu zaštitu, anti-age ef
     },
     {
         slug: "magic-mask",
-        name: "Magic Krema",
-        nameEn: "Magic Cream",
+        name: "Magic Mask",
+        nameEn: "Magic Mask",
         category: "pilinzi-maske",
         volume: "100ml",
         shortDescription: `Maska za balans i oporavak kože. Umiruje. Obnavlja. Štiti.`,
